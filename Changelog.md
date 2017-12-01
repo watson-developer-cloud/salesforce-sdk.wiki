@@ -1,3 +1,10 @@
+## Version 0.3.0
+
+_2017-12-01_
+
+ * New: Language Translator v2 service
+ * New: Visual Recognition v3 service
+
 ## Version 0.2.0
 
 _2017-11-17_
