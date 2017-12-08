@@ -1,3 +1,9 @@
+## Version 0.4.0
+
+_2017-12-08_
+
+ * New: Text to Speech v1 service
+
 ## Version 0.3.0
 
 _2017-12-01_
