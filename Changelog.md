@@ -1,3 +1,11 @@
+## Version 0.6.0
+
+_2017-12-28_
+ 
+ * Fix: Incorrect 'discovery' reference in NLU Test Class
+ * Fix: NLU analyze API with 'url' parameter option returns exception
+ * New: Ensure scratch orgs created in Travis are always deleted
+
 ## Version 0.5.0
 
 _2017-12-15_
