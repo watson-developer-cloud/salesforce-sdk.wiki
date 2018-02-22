@@ -1,3 +1,12 @@
+## Version 1.0.1
+
+_2018-2-20_
+
+- Fix: Compilation error preventing some users from successfully deploying
+- Fix: Issue with sending/receiving dynamic objects to/from API
+- Fix: Variable naming causing issues with Personality Insights
+- New: Self-paced Conversation lab in `examples/conversation` folder
+
 ## Version 1.0.0
 
 _2018-1-5_
