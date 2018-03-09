@@ -1,3 +1,62 @@
+## Version 1.1.0
+
+_2018-3-9_
+
+### General
+- Change: Remove version date constants from service classes
+
+### Conversation
+- New: `nodesVisitedDetails` parameter added to `message()`
+- New: `DialogNodeVisitedDetails` model
+- Change: `dialogNode` is now a required parameter for `createDialogNode()`
+- New: Add behavior constants to `DialogNodeNextStep`: `get_user_input`, `skip_user_input`, `reprompt`, `skip_slot`, `skip_all_slots`
+- New: `includeAudit` parameter added to the following methods: `getWorkspace()`, `listWorkspaces()`, `getIntent()`, `listIntents()`, `getExample()`, `listExamples()`, `getEntity()`, `listEntities()`, `getValue()`, `listValues()`, `getSynonym()`, `listSynonyms()`, `getDialogNode()`, `listDialogNodes()`, `getCounterexample()`, `listCounterexamples()`
+
+### Discovery
+- New: `createExpansions()` method added, along with the associated `CreateExpansionsOptions` model
+- New: `deleteExpansions()` method added, along with the associated `DeleteExpansionsOptions` model
+- New: `listExpansions()` method added, along with the associated `ListExpansionsOptions` model
+- New: `Expansion` and `Expansions` models
+- Change: `pt-br` language in `CreateCollectionOptions` changed to `pt`
+- New: `model` property added to `EnrichmentOptions` model
+- New: `similar`, `similarDocumentIds`, and `similarFields` parameters added to `federatedQuery()`, `federatedQueryNotices()`, `query()`, and `queryNotices()`
+
+### Natural Language Classifier
+- Change: `ClassifyInput` model removed
+- Change: `ErrorResponse` model removed
+
+### Natural Language Understanding
+- Change: `DBpediaResource` model removed
+- Change: `FeaturesResults` model removed
+- Change: `Parameters` model removed
+- Change: `FeaturesResults` model removed
+
+### Personality Insights
+- New: `getProfileAsCSV()` method added
+
+### Speech to Text
+- Change: `CreateAcousticModel` model removed
+- Change: `CreateLanguageModel` model removed
+- Change: `CustomWordBuilder` model removed
+- Change: `CustomWords` and `CustomWordsBuilder` models removed
+- Change: `KeywordResults` model removed
+- Change: `keywordsResult` property in `SpeechRecognitionResult` model changed from type `KeywordResults` to `Map<String, List<KeywordResult>>`
+
+### Text to Speech
+- Change: `CustomWord` model removed and usages can be replaced with `Word`
+
+### Tone Analyzer
+- Change: `contentLanguage` parameter added to `toneChat`
+- Change: `utteranceId` property in `UtteranceAnalysis` model changed from a `String` type to `Long`
+
+### Visual Recognition
+- New: `retrained` property added to `Classifier` model
+- New: `code` property added to `ErrorInfo` model
+- **Note:** For both changes below, the `parameters` property still exists. However, it is recommended to use the new top-level properties meant to replace it, as it will be a better experience. The `parameters` property will also be removed completely in the future.
+  - Change: `parameters` property of the `ClassifyOptions` model replaced with the following properties: `url`, `threshold`, `owners`, and `classifierIds`
+  - Change: `parameters` property of the `DetectFacesOptions` model replaced with `url`
+
+
 ## Version 1.0.1
 
 _2018-2-20_
