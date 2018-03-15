@@ -1,3 +1,17 @@
+Version 1.2.0
+
+_2018-3-15_
+
+**Rebranded Service: Conversation -> Assistant**
+
+The Conversation service is rebranding to Assistant, and the Assistant service is included in this release. Since it's just a rebrand, functionality is equal between them and migrating should just involve renaming class references. However, both will be available in the SDK for this release.
+
+### Assistant
+- New: `DialogNode` adds `digressIn`, `digressOut`, and `digressOutSlots` properties
+
+### Speech to Text
+- Fix: `recognizeUsingWebSocket()` has been fixed to allow proper passing of parameters from the SDK to the API | [#895](https://github.com/watson-developer-cloud/java-sdk/pull/895)confi
+
 ## Version 1.1.0
 
 _2018-3-9_
