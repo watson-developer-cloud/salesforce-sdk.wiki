@@ -10,7 +10,7 @@ The Conversation service is rebranding to Assistant, and the Assistant service i
 - New: `DialogNode` adds `digressIn`, `digressOut`, and `digressOutSlots` properties
 
 ### Speech to Text
-- Fix: `recognizeUsingWebSocket()` has been fixed to allow proper passing of parameters from the SDK to the API | [#895](https://github.com/watson-developer-cloud/java-sdk/pull/895)confi
+- Fix: `recognizeUsingWebSocket()` has been fixed to allow proper passing of parameters from the SDK to the API | [#895](https://github.com/watson-developer-cloud/java-sdk/pull/895)
 
 ## Version 1.1.0
 
