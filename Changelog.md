@@ -1,4 +1,40 @@
-Version 1.2.0
+## Version 1.3.0
+
+_2018-4-26_
+
+### General
+- Fix: All services now pass 75% code coverage mark, meaning they can be deployed individually
+
+### Assistant
+- New: `conditions` property added to `DialogNodeVisitedDetails` model
+- New: `nextCursor` property added to `LogPagination` model
+- New: `nextCursor` and `refreshCursor` properties added to `Pagination` model
+
+### Conversation
+- New: `DialogNode` adds `digressIn`, `digressOut`, and `digressOutSlots` properties
+- New: `conditions` property added to `DialogNodeVisitedDetails` model
+- New: `nextCursor` property added to `LogPagination` model
+- New: `nextCursor` and `refreshCursor` properties added to `Pagination` model
+
+### Discovery
+- New: `evidenceCount` property added to `queryEntities()` and `queryRelations()` methods
+- New: Support for remaining query aggregations added (`filter`, `nested`, `timeslice`, `top_hits`, `unique_count`)
+- New: `segment` property added to `Conversions` model
+- New: `QueryEntitiesResponseItem` model added
+- New: `QueryEvidence` model added
+- New: `QueryEvidenceEntity` model added
+- New: `code`, `filename`, `fileType`, `sha1`, and `notices` properties added to the `QueryNoticesResult` model
+- New: `evidence` property added to `QueryRelationsRelationship` model
+- New: `SegmentSettings` model added
+
+### Speech to Text
+- New: `baseModelVersion` property added to `recognize()` method
+
+### Visual Recognition
+- Change: `FaceIdentity` model removed
+- Change: `identity` property removed from `Face` model
+
+## Version 1.2.0
 
 _2018-3-15_
 
