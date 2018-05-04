@@ -1,3 +1,13 @@
+## Version 1.4.0
+
+_2018-5-4_
+
+### General
+- New: Support for authentication through IAM. See main README for more details.
+
+### Discovery
+- Fix: File uploading for `addDocument()`, `updateDocument()`, and `testConfigurationInEnvironment()`
+
 ## Version 1.3.0
 
 _2018-4-26_
