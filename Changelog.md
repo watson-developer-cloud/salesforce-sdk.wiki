@@ -1,3 +1,14 @@
+## Version 2.0.0
+
+_2018-5-11_
+
+### General
+- New: Support for sending request headers and parsing response headers. See main README for more details.
+- Fix: Dependency on the Discovery in the `IBMWatsonServiceTest` class removed. You should now be able to successfully deploy individual services without including the Discovery service.
+
+### Discovery
+- Change: Builder pattern added for the enrichment models: `EnrichmentOptions`, `NluEnrichmentEmotion`, `NluEnrichmentEntities`, `NluEnrichmentFeatures`, `NluEnrichmentKeywords`, `NluEnrichmentSemanticRoles`, `NluEnrichmentSentiment`. This is a breaking change if you're using those models, so see the migration guide for help.
+
 ## Version 1.4.0
 
 _2018-5-4_
