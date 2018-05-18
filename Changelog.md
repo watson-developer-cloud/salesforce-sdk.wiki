@@ -1,3 +1,19 @@
+## Version 2.1.0
+
+_2018-05-18_
+
+### General
+- Change: `@isTest` annotation added to `IBMWatsonMockResponses` to imporve code coverage
+
+### Assistant
+- New: `deleteUserData()` method added, along with associated options model
+
+### Conversation
+- New: `deleteUserData()` method added, along with associated options model
+
+### Discovery
+- New: `deleteUserData()` method added, along with associated options model
+
 ## Version 2.0.0
 
 _2018-5-11_
