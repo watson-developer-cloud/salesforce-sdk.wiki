@@ -1,3 +1,21 @@
+## Version 2.2.0
+
+_2018-05-30_
+
+### General
+- Default IAM authentication URL changed from `https://iam.ng.bluemix.net/identity/token` to `https://iam.bluemix.net/identity/token`
+
+### Speech to Text
+- `deleteUserData()` method added, along with associated options model
+
+### Text to Speech
+- `deleteUserData()` method added, along with associated options model
+
+### Visual Recognition
+- Old service instances work properly again without having to explicitly set the endpoint
+- `deleteUserData()` method added, along with associated options model
+
+
 ## Version 2.1.0
 
 _2018-05-18_
