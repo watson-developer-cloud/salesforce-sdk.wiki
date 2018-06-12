@@ -1,3 +1,10 @@
+## Version 2.3.0
+
+_2018-06-12_
+
+### Language Translator
+- Language Translator v3 released! This can be accessed using the new `IBMLanguageTranslatorV3`
+
 ## Version 2.2.0
 
 _2018-05-30_
