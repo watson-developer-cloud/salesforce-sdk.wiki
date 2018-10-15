@@ -262,7 +262,7 @@ Now:
 ```java
 IBMPersonalityInsightsV3Models.ProfileOptions options = new IBMPersonalityInsightsV3Models.ProfileOptionsBuilder()
   .text('This is some example profile text')
-  .csvHeaders(true) // you now specify the headers option in thr ProfileOptionsBuilder
+  .csvHeaders(true) // you now specify the headers option in the ProfileOptionsBuilder
   .build();
 
 // return type and method name have changed
