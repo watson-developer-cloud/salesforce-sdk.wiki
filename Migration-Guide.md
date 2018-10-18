@@ -313,6 +313,35 @@ IBMVisualRecognitionV3Models.ClassifyOptions options = new IBMVisualRecognitionV
   .build();
 ```
 
+The `CreateClassifierOptions/CreateClassifierOptionsBuilder` and `UpdateClassifierOptions/UpdateClassifierOptionsBuilder` models have also changed. Previously on the "options" models, there was a property called `classnamePositiveExamples`, which was a `Map<String, IBMWatsonFile>` that held the class name and files themselves. This has been replaced with two separate properties: one for the files, and one for the filenames. Below is a comparison using `CreateClassifierOptions`.
+
+Before:
+```java
+IBMVisualRecognitionV3Models.CreateClassifierOptions options = new IBMVisualRecognitionV3Models.CreateClassifierOptionsBuilder()
+  .name('example-classifier')
+  .addClass('positive-class-name', positiveClassFileVariable) // takes class name and the corresponding file
+  .build();
+```
+
+Now:
+```java
+// one variable to hold the class names and corresponding files
+Map<String, IBMWatsonFile> positiveExampleFiles = new Map<String,IBMWatsonFile>();
+positiveExamples.put('positive-class-name', positiveClassFileVariable);
+
+// another to hold the SAME class names and corresponding filenames
+Map<String, String> positiveExampleFilenames = new Map<String, String>();
+positiveExampleFilenames.put('positive-class-name', 'positive-class-filename');
+
+IBMVisualRecognitionV3Models.CreateClassifierOptions options = new IBMVisualRecognitionV3Models.CreateClassifierOptionsBuilder()
+  .name('example-classifier')
+  .positiveExamples(positiveExampleFiles)
+  .positiveExamplesFilename(positiveExampleFilenames)
+  .build();
+```
+
+It's important to note that the `positiveExampleFiles` and `positiveExampleFilenames` objects are tied together by the same key values, which represents the positive class.
+
 Finally, authentication using the basic API key has been removed in this version. To authenticate with Visual Recognition from now on, you must use either username/password or IAM credentials with the `IBMWatsonIAMOptions` class. See the [authentication section](https://github.com/watson-developer-cloud/salesforce-sdk#specifying-credentials-in-the-apex-code) of the main README for full defails on using these methods.
 
 ## Version 2.0.0
